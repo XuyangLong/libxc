@@ -1,0 +1,36 @@
+[ 97%] Built target xc
+[ 98%] Built target xcf03
+[ 99%] Built target xcf90
+[100%] Built target xc-info
+[100%] Built target xc-threshold
+Install the project...
+-- Install configuration: "Release"
+-- Installing: /home/xylong/abacus-develop/toolchain/install/libxc-6.2.2/include/xc.h
+-- Installing: /home/xylong/abacus-develop/toolchain/install/libxc-6.2.2/include/xc_funcs.h
+-- Installing: /home/xylong/abacus-develop/toolchain/install/libxc-6.2.2/include/xc_funcs_worker.h
+-- Installing: /home/xylong/abacus-develop/toolchain/install/libxc-6.2.2/include/xc_funcs_removed.h
+-- Installing: /home/xylong/abacus-develop/toolchain/install/libxc-6.2.2/include/xc_version.h
+-- Installing: /home/xylong/abacus-develop/toolchain/install/libxc-6.2.2/bin/xc-info
+-- Set non-toolchain portion of runtime path of "/home/xylong/abacus-develop/toolchain/install/libxc-6.2.2/bin/xc-info" to "$ORIGIN:$ORIGIN/../lib"
+-- Installing: /home/xylong/abacus-develop/toolchain/install/libxc-6.2.2/lib/libxc.so.12
+-- Set non-toolchain portion of runtime path of "/home/xylong/abacus-develop/toolchain/install/libxc-6.2.2/lib/libxc.so.12" to "$ORIGIN:$ORIGIN/../lib"
+-- Installing: /home/xylong/abacus-develop/toolchain/install/libxc-6.2.2/lib/libxc.so
+-- Up-to-date: /home/xylong/abacus-develop/toolchain/install/libxc-6.2.2/lib/libxc.so.12
+-- Up-to-date: /home/xylong/abacus-develop/toolchain/install/libxc-6.2.2/lib/libxc.so
+-- Installing: /home/xylong/abacus-develop/toolchain/install/libxc-6.2.2/lib/libxcf03.so.12
+-- Set non-toolchain portion of runtime path of "/home/xylong/abacus-develop/toolchain/install/libxc-6.2.2/lib/libxcf03.so.12" to "$ORIGIN:$ORIGIN/../lib"
+-- Installing: /home/xylong/abacus-develop/toolchain/install/libxc-6.2.2/lib/libxcf03.so
+-- Installing: /home/xylong/abacus-develop/toolchain/install/libxc-6.2.2/lib/libxcf90.so.12
+-- Set non-toolchain portion of runtime path of "/home/xylong/abacus-develop/toolchain/install/libxc-6.2.2/lib/libxcf90.so.12" to "$ORIGIN:$ORIGIN/../lib"
+-- Installing: /home/xylong/abacus-develop/toolchain/install/libxc-6.2.2/lib/libxcf90.so
+-- Installing: /home/xylong/abacus-develop/toolchain/install/libxc-6.2.2/include/xc_f03_lib_m.mod
+-- Installing: /home/xylong/abacus-develop/toolchain/install/libxc-6.2.2/include/xc_f90_lib_m.mod
+-- Installing: /home/xylong/abacus-develop/toolchain/install/libxc-6.2.2/lib/pkgconfig/libxcf03.pc
+-- Installing: /home/xylong/abacus-develop/toolchain/install/libxc-6.2.2/lib/pkgconfig/libxcf90.pc
+-- Installing: /home/xylong/abacus-develop/toolchain/install/libxc-6.2.2/lib/cmake/Libxc/LibxcConfig.cmake
+-- Installing: /home/xylong/abacus-develop/toolchain/install/libxc-6.2.2/lib/cmake/Libxc/LibxcConfigVersion.cmake
+-- Installing: /home/xylong/abacus-develop/toolchain/install/libxc-6.2.2/lib/cmake/Libxc/LibxcTargets-C.cmake
+-- Installing: /home/xylong/abacus-develop/toolchain/install/libxc-6.2.2/lib/cmake/Libxc/LibxcTargets-C-release.cmake
+-- Installing: /home/xylong/abacus-develop/toolchain/install/libxc-6.2.2/lib/cmake/Libxc/LibxcTargets-Fortran.cmake
+-- Installing: /home/xylong/abacus-develop/toolchain/install/libxc-6.2.2/lib/cmake/Libxc/LibxcTargets-Fortran-release.cmake
+-- Installing: /home/xylong/abacus-develop/toolchain/install/libxc-6.2.2/lib/pkgconfig/libxc.pc

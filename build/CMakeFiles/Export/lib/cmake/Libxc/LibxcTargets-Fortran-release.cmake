@@ -1,0 +1,39 @@
+#----------------------------------------------------------------
+# Generated CMake target import file for configuration "Release".
+#----------------------------------------------------------------
+
+# Commands may need to know the format version.
+set(CMAKE_IMPORT_FILE_VERSION 1)
+
+# Import target "Libxc::xc" for configuration "Release"
+set_property(TARGET Libxc::xc APPEND PROPERTY IMPORTED_CONFIGURATIONS RELEASE)
+set_target_properties(Libxc::xc PROPERTIES
+  IMPORTED_LOCATION_RELEASE "${_IMPORT_PREFIX}/lib/libxc.so.12"
+  IMPORTED_SONAME_RELEASE "libxc.so.12"
+  )
+
+list(APPEND _IMPORT_CHECK_TARGETS Libxc::xc )
+list(APPEND _IMPORT_CHECK_FILES_FOR_Libxc::xc "${_IMPORT_PREFIX}/lib/libxc.so.12" )
+
+# Import target "Libxc::xcf03" for configuration "Release"
+set_property(TARGET Libxc::xcf03 APPEND PROPERTY IMPORTED_CONFIGURATIONS RELEASE)
+set_target_properties(Libxc::xcf03 PROPERTIES
+  IMPORTED_LOCATION_RELEASE "${_IMPORT_PREFIX}/lib/libxcf03.so.12"
+  IMPORTED_SONAME_RELEASE "libxcf03.so.12"
+  )
+
+list(APPEND _IMPORT_CHECK_TARGETS Libxc::xcf03 )
+list(APPEND _IMPORT_CHECK_FILES_FOR_Libxc::xcf03 "${_IMPORT_PREFIX}/lib/libxcf03.so.12" )
+
+# Import target "Libxc::xcf90" for configuration "Release"
+set_property(TARGET Libxc::xcf90 APPEND PROPERTY IMPORTED_CONFIGURATIONS RELEASE)
+set_target_properties(Libxc::xcf90 PROPERTIES
+  IMPORTED_LOCATION_RELEASE "${_IMPORT_PREFIX}/lib/libxcf90.so.12"
+  IMPORTED_SONAME_RELEASE "libxcf90.so.12"
+  )
+
+list(APPEND _IMPORT_CHECK_TARGETS Libxc::xcf90 )
+list(APPEND _IMPORT_CHECK_FILES_FOR_Libxc::xcf90 "${_IMPORT_PREFIX}/lib/libxcf90.so.12" )
+
+# Commands beyond this point should not need to know the version.
+set(CMAKE_IMPORT_FILE_VERSION)

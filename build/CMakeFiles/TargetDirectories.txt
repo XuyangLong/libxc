@@ -1,0 +1,11 @@
+/home/xylong/abacus-develop/toolchain/build/libxc-6.2.2/build/CMakeFiles/xc.dir
+/home/xylong/abacus-develop/toolchain/build/libxc-6.2.2/build/CMakeFiles/xcf03.dir
+/home/xylong/abacus-develop/toolchain/build/libxc-6.2.2/build/CMakeFiles/xcf90.dir
+/home/xylong/abacus-develop/toolchain/build/libxc-6.2.2/build/CMakeFiles/xc-info.dir
+/home/xylong/abacus-develop/toolchain/build/libxc-6.2.2/build/CMakeFiles/xc-threshold.dir
+/home/xylong/abacus-develop/toolchain/build/libxc-6.2.2/build/CMakeFiles/edit_cache.dir
+/home/xylong/abacus-develop/toolchain/build/libxc-6.2.2/build/CMakeFiles/rebuild_cache.dir
+/home/xylong/abacus-develop/toolchain/build/libxc-6.2.2/build/CMakeFiles/list_install_components.dir
+/home/xylong/abacus-develop/toolchain/build/libxc-6.2.2/build/CMakeFiles/install.dir
+/home/xylong/abacus-develop/toolchain/build/libxc-6.2.2/build/CMakeFiles/install/local.dir
+/home/xylong/abacus-develop/toolchain/build/libxc-6.2.2/build/CMakeFiles/install/strip.dir

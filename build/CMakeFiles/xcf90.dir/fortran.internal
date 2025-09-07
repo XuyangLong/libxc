@@ -1,0 +1,3 @@
+# The fortran modules provided by this target.
+provides
+ xc_f90_lib_m.mod

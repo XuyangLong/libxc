@@ -1,0 +1,1 @@
+/usr/bin/gfortran -fPIC -O2 -fPIC -fno-omit-frame-pointer -fopenmp -g -march=native -mtune=native -fbacktrace -O3 -shared -Wl,-soname,libxcf03.so.12 -o libxcf03.so.12 CMakeFiles/xcf03.dir/src/libxc_master.F90.o  -Wl,-rpath,/home/xylong/abacus-develop/toolchain/build/libxc-6.2.2/build: libxc.so.12 -lm 
